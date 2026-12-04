@@ -7,7 +7,7 @@
 
 <h3 align="center">Binmeden bilirsin.</h3>
 
-Vagon, İstanbul'da yayına hazırlanan bir taksi çağırma platformu. Yolcu, araca binmeden önce ücreti, şoförü ve varış süresini bilir. Şoför de kimi, nereden alacağını ve ne kazanacağını yolculuğu kabul etmeden görür.
+Vagon, İstanbul'da yayına hazırlanan bir taksi çağırma platformu. Yolcu, araca binmeden önce tahmini ücreti, şoförü ve varış süresini bilir. Şoför de kimi, nereden alacağını ve ne kazanacağını yolculuğu kabul etmeden görür.
 
 Ürün şu an geliştirme aşamasında. Kodumuz şimdilik kapalı.
 
